@@ -1,1 +1,1 @@
-# July 9th, 2020
+[Week of July 5th](https://github.com/themightycodecoder/Element-shop/wiki/Week-of-July-5th,-2020)
